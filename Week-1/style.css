@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+
+#Top-Section{
+    background-color: #f8f1ea;
+}
+
+#Main_Banner{
+    padding: 50px;
+}
+
+.banner_text_heading{
+    font-size: 35px;
+}
+
+.banner_text_middle{
+    font-size: 16px;
+}
+
+.three-reasons img{
+    width: 60px;
+}
+
+
+.bottom-banner{
+    background-color: #f3e6dc;
+}
+
+
+.footer{
+    background-color: #f8f1ea;
+}
