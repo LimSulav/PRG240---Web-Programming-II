@@ -1,0 +1,10 @@
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:42:16 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:42:26 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 200 1834
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:42:48 +0545] "POST /SpringMvcHelloWorld/userregister HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:42:48 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:43:15 +0545] "POST /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:43:29 +0545] "GET /SpringMvcHelloWorld/api/employees HTTP/1.1" 406 864
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:43:34 +0545] "GET /SpringMvcHelloWorld/api/users HTTP/1.1" 406 864
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:08:44:11 +0545] "GET /SpringMvcHelloWorld/api/employees HTTP/1.1" 406 864
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:23:26:19 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [08/Apr/2026:23:26:19 +0545] "GET /favicon.ico HTTP/1.1" 304 -

@@ -1,0 +1,10 @@
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:12 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 404 756
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:16 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:16 +0545] "GET /SpringMvcHelloWorld/css/style.css HTTP/1.1" 404 768
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:22 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 200 1834
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:37 +0545] "POST /SpringMvcHelloWorld/userregister HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:37 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:45:37 +0545] "GET /SpringMvcHelloWorld/css/style.css HTTP/1.1" 404 768
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:51:28 +0545] "POST /SpringMvcHelloWorld/register HTTP/1.1" 200 5252
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:51:28 +0545] "GET /SpringMvcHelloWorld/css/style.css HTTP/1.1" 404 768
+0:0:0:0:0:0:0:1 - - [07/Apr/2026:21:53:40 +0545] "GET /SpringMvcHelloWorld/api/employees HTTP/1.1" 406 864
