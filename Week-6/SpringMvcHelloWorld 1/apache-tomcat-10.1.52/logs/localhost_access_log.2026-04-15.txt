@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:35 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 1964
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:39 +0545] "GET /SpringMvcHelloWorld/index HTTP/1.1" 200 3725
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:41 +0545] "GET /SpringMvcHelloWorld/login HTTP/1.1" 200 1458
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:43 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 200 1850
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:46 +0545] "GET /SpringMvcHelloWorld/ HTTP/1.1" 200 3725
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:48 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 200 1850
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:07:49:53 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 1964

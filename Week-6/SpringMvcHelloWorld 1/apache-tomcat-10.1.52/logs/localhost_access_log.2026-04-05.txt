@@ -1,0 +1,4 @@
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:19:59:46 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 500 14269
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:19:59:49 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 500 14269
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:21:45:45 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 500 14269
+0:0:0:0:0:0:0:1 - - [05/Apr/2026:21:45:46 +0545] "GET /favicon.ico HTTP/1.1" 304 -

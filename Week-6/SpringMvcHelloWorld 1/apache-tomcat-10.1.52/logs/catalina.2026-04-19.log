@@ -1,0 +1,611 @@
+19-Apr-2026 00:12:06.663 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 00:12:06.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 00:12:06.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 00:12:06.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 00:12:06.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 00:12:06.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 00:12:06.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 00:12:06.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 00:12:06.688 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 00:12:06.705 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 00:12:06.892 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 00:12:06.939 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [418] milliseconds
+19-Apr-2026 00:12:07.009 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 00:12:07.009 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 00:12:07.022 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 00:12:07.388 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [362] ms
+19-Apr-2026 00:12:07.389 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 00:12:07.817 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [428] ms
+19-Apr-2026 00:12:07.817 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 00:12:07.855 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [38] ms
+19-Apr-2026 00:12:07.856 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 00:12:07.922 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [65] ms
+19-Apr-2026 00:12:07.922 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 00:12:07.967 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [45] ms
+19-Apr-2026 00:12:07.972 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 00:12:08.055 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1115] milliseconds
+19-Apr-2026 14:00:30.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 14:00:30.597 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 14:00:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 14:00:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 14:00:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 14:00:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 14:00:30.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 14:00:30.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 14:00:30.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 14:00:30.605 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:00:30.605 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:00:30.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 14:00:30.629 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 14:00:30.629 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 14:00:30.629 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 14:00:30.629 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 14:00:30.629 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 14:00:30.630 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 14:00:30.630 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 14:00:30.630 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 14:00:30.630 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 14:00:30.632 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 14:00:30.632 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:00:30.632 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:00:30.632 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 14:00:30.642 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 14:00:30.668 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 14:00:30.972 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 14:00:31.039 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [755] milliseconds
+19-Apr-2026 14:00:31.181 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 14:00:31.181 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 14:00:31.210 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 14:00:31.795 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [583] ms
+19-Apr-2026 14:00:31.796 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 14:00:32.539 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [744] ms
+19-Apr-2026 14:00:32.540 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 14:00:32.618 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [79] ms
+19-Apr-2026 14:00:32.618 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 14:00:32.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [67] ms
+19-Apr-2026 14:00:32.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 14:00:32.739 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [53] ms
+19-Apr-2026 14:00:32.746 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 14:00:32.873 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1832] milliseconds
+19-Apr-2026 14:11:04.908 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:11:04.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 14:11:04.956 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 14:11:04.972 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 14:11:05.293 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 14:11:05.344 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [667] milliseconds
+19-Apr-2026 14:11:05.494 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 14:11:05.494 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 14:11:05.597 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 14:11:22.614 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 14:11:23.701 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [104] milliseconds.
+19-Apr-2026 14:11:30.437 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [24,839] ms
+19-Apr-2026 14:11:30.437 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 14:11:30.494 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [57] ms
+19-Apr-2026 14:11:30.494 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 14:11:31.256 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [762] ms
+19-Apr-2026 14:11:31.256 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 14:11:31.328 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [72] ms
+19-Apr-2026 14:11:31.328 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 14:11:31.407 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [79] ms
+19-Apr-2026 14:11:31.407 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 14:11:31.464 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [57] ms
+19-Apr-2026 14:11:31.478 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 14:11:31.612 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [26259] milliseconds
+19-Apr-2026 15:16:33.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 15:16:33.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 15:16:33.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 15:16:33.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 15:16:33.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 15:16:33.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 15:16:33.962 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 15:16:33.970 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 15:16:34.250 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 15:16:34.311 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [619] milliseconds
+19-Apr-2026 15:16:34.365 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 15:16:34.366 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 15:16:34.395 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 15:16:41.671 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 15:16:46.267 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [11,872] ms
+19-Apr-2026 15:16:46.272 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 15:16:46.353 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [81] ms
+19-Apr-2026 15:16:46.354 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 15:16:46.903 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [549] ms
+19-Apr-2026 15:16:46.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 15:16:46.992 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [88] ms
+19-Apr-2026 15:16:46.992 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 15:16:47.033 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [41] ms
+19-Apr-2026 15:16:47.033 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 15:16:47.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [40] ms
+19-Apr-2026 15:16:47.075 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 15:16:47.131 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [12818] milliseconds
+19-Apr-2026 20:46:13.288 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 20:46:13.294 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 20:46:13.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 20:46:13.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 20:46:13.296 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 20:46:13.296 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 20:46:13.296 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 20:46:13.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 20:46:13.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 20:46:13.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 20:46:13.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 20:46:13.319 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 20:46:13.319 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 20:46:13.319 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 20:46:13.320 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 20:46:13.320 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 20:46:13.320 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 20:46:13.320 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 20:46:13.320 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 20:46:13.321 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 20:46:13.321 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 20:46:13.322 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 20:46:13.322 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 20:46:13.322 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 20:46:13.322 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 20:46:13.329 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 20:46:13.350 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 20:46:13.636 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 20:46:13.715 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [648] milliseconds
+19-Apr-2026 20:46:13.941 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 20:46:13.941 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 20:46:14.040 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 20:46:18.215 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 20:46:23.750 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [9,709] ms
+19-Apr-2026 20:46:23.751 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 20:46:23.811 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [60] ms
+19-Apr-2026 20:46:23.811 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 20:46:24.533 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [722] ms
+19-Apr-2026 20:46:24.535 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 20:46:24.602 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [67] ms
+19-Apr-2026 20:46:24.602 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 20:46:24.657 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [55] ms
+19-Apr-2026 20:46:24.657 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 20:46:24.710 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [53] ms
+19-Apr-2026 20:46:24.715 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 20:46:24.781 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [11053] milliseconds
+19-Apr-2026 21:00:58.418 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SpringMvcHelloWorld]
+19-Apr-2026 21:00:58.418 WARNING [Catalina-utility-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+19-Apr-2026 21:02:46.593 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 21:02:46.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 21:02:46.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 21:02:46.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:02:46.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:02:46.638 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 21:02:46.638 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 21:02:46.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 21:02:46.642 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:02:46.642 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:02:46.642 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 21:02:46.650 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 21:02:46.662 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 21:02:47.050 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:02:47.140 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [989] milliseconds
+19-Apr-2026 21:02:47.234 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 21:02:47.236 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 21:02:47.263 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 21:02:47.965 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [144] milliseconds.
+19-Apr-2026 21:02:48.018 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [752] ms
+19-Apr-2026 21:02:48.018 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 21:02:48.996 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [978] ms
+19-Apr-2026 21:02:48.996 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 21:02:49.093 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [97] ms
+19-Apr-2026 21:02:49.093 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 21:02:49.176 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [81] ms
+19-Apr-2026 21:02:49.176 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 21:02:49.236 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [60] ms
+19-Apr-2026 21:02:49.246 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:02:49.534 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2395] milliseconds
+19-Apr-2026 21:03:21.083 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:03:30.677 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 21:03:30.688 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 21:03:30.688 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 21:03:30.688 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 21:03:30.688 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 21:03:30.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 21:03:30.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 21:03:30.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 21:03:30.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 21:03:30.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:03:30.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:03:30.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 21:03:30.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 21:03:30.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 21:03:30.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 21:03:30.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:03:30.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:03:30.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 21:03:30.726 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 21:03:30.740 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 21:03:31.097 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:03:31.166 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [807] milliseconds
+19-Apr-2026 21:03:31.239 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 21:03:31.241 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 21:03:31.307 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:03:33.320 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:03:33.500 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [146] milliseconds.
+19-Apr-2026 21:03:33.552 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [2,245] ms
+19-Apr-2026 21:03:33.554 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 21:03:33.629 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [77] ms
+19-Apr-2026 21:03:33.629 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 21:03:34.465 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [836] ms
+19-Apr-2026 21:03:34.467 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 21:03:34.549 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [82] ms
+19-Apr-2026 21:03:34.551 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 21:03:34.627 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [76] ms
+19-Apr-2026 21:03:34.629 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 21:03:34.689 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [58] ms
+19-Apr-2026 21:03:34.699 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:03:35.042 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3877] milliseconds
+19-Apr-2026 21:14:18.130 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:14:18.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 21:14:18.157 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 21:14:18.173 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 21:14:18.362 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:14:18.409 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [424] milliseconds
+19-Apr-2026 21:14:18.473 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 21:14:18.473 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 21:14:18.520 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:14:19.428 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:14:19.523 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [1,002] ms
+19-Apr-2026 21:14:19.524 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 21:14:19.562 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [37] ms
+19-Apr-2026 21:14:19.562 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 21:14:19.936 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [374] ms
+19-Apr-2026 21:14:19.936 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 21:14:19.978 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [38] ms
+19-Apr-2026 21:14:19.978 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 21:14:20.002 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [24] ms
+19-Apr-2026 21:14:20.002 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 21:14:20.036 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [34] ms
+19-Apr-2026 21:14:20.036 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:14:20.075 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1672] milliseconds
+19-Apr-2026 21:27:00.722 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SpringMvcHelloWorld]
+19-Apr-2026 21:27:30.776 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:27:35.528 INFO [Catalina-utility-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:27:40.219 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [9,443] ms
+19-Apr-2026 21:27:58.519 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 21:27:58.527 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:27:58.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:27:58.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 21:27:58.544 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 21:27:58.552 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 21:27:58.719 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:27:58.752 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1084)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:520)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:955)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:709)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:732)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:299)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:264)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:219)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1431)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1444)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:82)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1082)
+		... 13 more
+19-Apr-2026 21:27:58.754 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [367] milliseconds
+19-Apr-2026 21:27:58.798 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 21:27:58.798 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 21:27:58.823 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:28:01.053 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:28:04.211 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [5,388] ms
+19-Apr-2026 21:28:04.211 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 21:28:04.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [34] ms
+19-Apr-2026 21:28:04.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 21:28:04.594 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [346] ms
+19-Apr-2026 21:28:04.594 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 21:28:04.640 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [46] ms
+19-Apr-2026 21:28:04.640 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 21:28:04.678 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [38] ms
+19-Apr-2026 21:28:04.678 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 21:28:04.702 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [24] ms
+19-Apr-2026 21:28:04.706 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [5950] milliseconds
+19-Apr-2026 21:28:04.706 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8005] (base port [8005] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:531)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:848)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:796)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+19-Apr-2026 21:28:04.709 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:28:04.709 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+19-Apr-2026 21:28:04.740 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+19-Apr-2026 21:28:04.748 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:28:04.752 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:28:09.495 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 21:28:09.501 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 21:28:09.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 21:28:09.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 21:28:09.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 21:28:09.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 21:28:09.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 21:28:09.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 21:28:09.503 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 21:28:09.503 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:28:09.503 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:28:09.514 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 21:28:09.515 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 21:28:09.515 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 21:28:09.515 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:28:09.516 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 21:28:09.521 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 21:28:09.527 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 21:28:09.708 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:28:09.835 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1084)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:520)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:955)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:709)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:732)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:299)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:264)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:219)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1431)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1444)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:82)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1082)
+		... 13 more
+19-Apr-2026 21:28:09.836 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [476] milliseconds
+19-Apr-2026 21:28:09.870 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 21:28:09.870 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 21:28:09.894 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:28:12.224 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:28:15.440 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [5,546] ms
+19-Apr-2026 21:28:15.440 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 21:28:15.474 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [34] ms
+19-Apr-2026 21:28:15.474 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 21:28:15.802 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [328] ms
+19-Apr-2026 21:28:15.807 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 21:28:15.840 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [34] ms
+19-Apr-2026 21:28:15.840 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 21:28:15.873 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [33] ms
+19-Apr-2026 21:28:15.873 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 21:28:15.897 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [24] ms
+19-Apr-2026 21:28:15.899 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [6063] milliseconds
+19-Apr-2026 21:28:15.903 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8005] (base port [8005] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:531)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:848)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:796)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+19-Apr-2026 21:28:15.903 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:28:15.903 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+19-Apr-2026 21:28:15.928 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+19-Apr-2026 21:28:15.936 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:28:15.936 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:43:51.019 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SpringMvcHelloWorld]
+19-Apr-2026 21:43:51.028 WARNING [Catalina-utility-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+19-Apr-2026 21:44:31.078 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:44:34.248 INFO [Catalina-utility-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:44:44.805 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+19-Apr-2026 21:44:44.809 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+19-Apr-2026 21:44:44.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+19-Apr-2026 21:44:44.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Microsoft\jdk-17.0.16.8-hotspot
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.16+8-LTS
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:44:44.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+19-Apr-2026 21:44:44.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+19-Apr-2026 21:44:44.827 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.12] using APR version [1.7.6].
+19-Apr-2026 21:44:44.832 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.4 30 Sep 2025]
+19-Apr-2026 21:44:45.010 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:44:45.053 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [391] milliseconds
+19-Apr-2026 21:44:45.120 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Apr-2026 21:44:45.123 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+19-Apr-2026 21:44:45.166 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+19-Apr-2026 21:44:47.719 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Apr-2026 21:44:51.341 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [6,175] ms
+19-Apr-2026 21:44:51.341 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+19-Apr-2026 21:44:51.377 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [36] ms
+19-Apr-2026 21:44:51.378 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+19-Apr-2026 21:44:51.782 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [404] ms
+19-Apr-2026 21:44:51.782 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+19-Apr-2026 21:44:51.827 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [45] ms
+19-Apr-2026 21:44:51.828 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+19-Apr-2026 21:44:51.861 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [33] ms
+19-Apr-2026 21:44:51.861 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+19-Apr-2026 21:44:51.890 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\WFC\Documents\College Assignments (New)\4th Year\PRG240\PRG240---Web-Programming-II\Week-6\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [29] ms
+19-Apr-2026 21:44:51.894 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Apr-2026 21:44:51.941 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [6885] milliseconds
