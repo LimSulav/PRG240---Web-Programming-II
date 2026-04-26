@@ -1,0 +1,9 @@
+com\example\model\FoodReviewCrudTest.class
+com\example\cucumber\RunCucumberTest.class
+com\example\cucumber\FoodReviewStepDefinitions.class
+com\example\gatling\UserRegistrationSimulation.class
+com\example\cucumber\RunFoodReviewCucumberTest.class
+com\example\gatling\FoodReviewSimulation.class
+com\example\model\FoodReviewValidationTest.class
+com\example\model\UserValidationTest.class
+com\example\model\UserCrudTest.class

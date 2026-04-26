@@ -1,0 +1,9 @@
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:17:57:31 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 404 784
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:17:57:32 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 404 784
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:17:57:45 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:17:57:54 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:18:08:15 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 500 27412
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:18:08:16 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 500 27412
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:18:08:19 +0545] "GET /SpringMvcHelloWorld/userregister HTTP/1.1" 500 27412
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:18:20:17 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 500 27412
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:18:20:18 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 500 27412

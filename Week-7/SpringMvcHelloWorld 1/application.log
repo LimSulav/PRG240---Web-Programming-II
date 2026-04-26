@@ -1,0 +1,38 @@
+2026-04-15 07:56:51 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 07:57:17 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:05:21 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:34:01 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:34:19 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-15 08:34:22 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-15 08:34:24 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:34:25 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 6267 ms
+2026-04-15 08:34:59 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:35:11 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-15 08:35:13 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-15 08:35:14 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:35:14 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3436 ms
+2026-04-15 08:37:37 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:37:59 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-15 08:38:32 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:43:52 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:44:22 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:50:47 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:52:46 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:53:39 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:57:47 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:58:02 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 07:58:04 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 07:58:05 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:58:05 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3323 ms
+2026-04-17 07:59:27 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:59:41 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 07:59:43 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 07:59:44 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 07:59:44 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3513 ms
+2026-04-17 08:02:11 [http-nio-8080-exec-1] WARN  o.s.web.servlet.PageNotFound - No mapping for GET /SpringMvcHelloWorld/api/employees
+2026-04-17 08:02:11 [http-nio-8080-exec-1] WARN  o.s.web.servlet.PageNotFound - No endpoint GET /SpringMvcHelloWorld/api/employees.
+2026-04-18 01:48:43 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-18 01:48:54 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-18 01:48:56 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-18 01:48:57 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-18 01:48:57 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2885 ms

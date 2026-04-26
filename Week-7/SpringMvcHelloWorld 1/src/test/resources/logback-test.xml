@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Logback configuration for the TEST scope (JUnit, Cucumber, Gatling).
+
+    This file is loaded automatically by Logback during test runs.
+    It keeps test output clean — only WARN and above goes to console.
+
+    Gatling uses its own internal logging separately for simulation results.
+-->
+<configuration>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Keep Gatling's own internal logs at WARN to avoid noise -->
+    <logger name="io.gatling" level="WARN"/>
+
+    <!-- Keep test framework logs at WARN -->
+    <logger name="io.cucumber" level="WARN"/>
+    <logger name="org.junit"   level="WARN"/>
+
+    <!-- App logs at INFO during tests so you can see what's happening -->
+    <logger name="com.example" level="INFO"/>
+
+    <root level="WARN">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+</configuration>
